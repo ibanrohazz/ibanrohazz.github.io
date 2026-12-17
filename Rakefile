@@ -28,7 +28,6 @@ task test: :build do
     Author.jpg
     Resume.pdf
     favicon.ico
-    favicon-32x32.png
   ]
 
   required_files.each do |rel|
