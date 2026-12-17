@@ -5,6 +5,7 @@
     <ul class="expertise-list">
       {% for item in group.items %}
       <li class="expertise-item">
+        {% if item.icon %}
         <img
           src="{{ '/assets/devicon/' | append: item.icon | relative_url }}"
           alt="{{ item.name }}"
@@ -12,6 +13,9 @@
           class="expertise-icon"
           loading="lazy"
         />
+        {% else %}
+        <span class="expertise-badge">{{ item.name }}</span>
+        {% endif %}
       </li>
       {% endfor %}
     </ul>
