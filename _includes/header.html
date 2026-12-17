@@ -1,0 +1,34 @@
+<nav class="site-nav" aria-label="Main navigation">
+  <div class="site-nav-inner">
+    <ul class="site-nav-list">
+      {% for item in site.data.menu %}
+      <li>
+        {% if item.external %}
+        <a
+          href="{{ item.href }}"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="site-nav-link"
+        >
+          {{ item.name }}
+        </a>
+        {% else %}
+        {% assign is_active = false %}
+        {% if item.path == "/" and page.url == "/" %}
+          {% assign is_active = true %}
+        {% elsif item.path != "/" and page.url contains item.path %}
+          {% assign is_active = true %}
+        {% endif %}
+        <a
+          href="{{ item.path | relative_url }}"
+          class="site-nav-link{% if is_active %} is-active{% endif %}"
+          {% if is_active %}aria-current="page"{% endif %}
+        >
+          {{ item.name }}
+        </a>
+        {% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</nav>

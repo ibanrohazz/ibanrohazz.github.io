@@ -1,0 +1,8 @@
+{% assign words = site.data.author.intro.scroller %}
+<div class="scroller">
+  <span>
+    {%- for word in words -%}
+      {{ word }}{% unless forloop.last %}<br />{% endunless %}
+    {%- endfor -%}
+  </span>
+</div>

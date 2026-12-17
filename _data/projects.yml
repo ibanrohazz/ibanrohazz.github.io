@@ -1,0 +1,29 @@
+- title: "Software Engineering Co-Op Project"
+  description: "Collaborated with a partner to implement a more comprehensive test data set and introduce test cases validation for existing and future components"
+  href: "https://github.com/RIT-Software-Engineering/RIT-SE-Senior-Project/milestone/7"
+  github: "https://github.com/RIT-Software-Engineering/RIT-SE-Senior-Project"
+  tech:
+    - "Github"
+    - "Test Data"
+    - "Test Case Documentation"
+  current: true
+
+- title: "News-AI"
+  description: "A simple news application that uses AI to summarize articles and text to speech to provide a more concise reading experience"
+  href: ""
+  github: "https://github.com/ajbarea/news-ai"
+  tech:
+    - "React"
+    - "FastAPI"
+    - "NLP"
+  current: false
+
+- title: "One-Stop-Shop"
+  description: "A mobile application that seeks to address the student shortcomings of Brightspace Pulse application"
+  href: ""
+  github: "https://github.com/haydenc102502/one-stop-shop"
+  tech:
+    - "React Native"
+    - "Model Driven Development"
+    - "Android Studio"
+  current: false

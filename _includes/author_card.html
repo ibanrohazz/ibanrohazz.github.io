@@ -1,0 +1,39 @@
+{% assign author = site.data.author %}
+<div class="author-card">
+  <div class="author-card-header">
+    <img
+      src="{{ author.image | relative_url }}"
+      loading="lazy"
+      alt="{{ author.name }}"
+      class="author-avatar"
+    />
+    <div class="author-identity">
+      <h1 class="author-name">{{ author.name }}</h1>
+      <div class="author-position">{{ author.position }}</div>
+      <a href="mailto:{{ author.email }}" class="author-email-mobile">
+        {{ author.email }}
+      </a>
+    </div>
+  </div>
+
+  <div class="author-details">
+    <div class="author-detail-row">
+      {% include icon.html name="mail" class="author-detail-icon" %}
+      <a href="mailto:{{ author.email }}">{{ author.email }}</a>
+    </div>
+    <div class="author-detail-row">
+      {% include icon.html name="glob" class="author-detail-icon" %}
+      <p>{{ author.location }}</p>
+    </div>
+    <div class="author-detail-row">
+      {% include icon.html name="github" class="author-detail-icon" %}
+      <a
+        href="https://github.com/{{ author.github }}"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        {{ author.github }}
+      </a>
+    </div>
+  </div>
+</div>

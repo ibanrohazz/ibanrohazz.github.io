@@ -1,0 +1,47 @@
+# Site settings
+title: "Ivan Rojas"
+description: "An Aspiring Software Engineering Student"
+slogan: "It is what it is"
+lang: "en-US"
+url: "https://ibanrohazz.github.io"
+baseurl: ""
+
+# Build settings
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    css_class: "highlight"
+
+permalink: /blog/:title/
+
+sass:
+  sass_dir: _sass
+  style: compressed
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Defaults
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+
+# Exclude from processing
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - Rakefile
+  - README.md
+  - vendor/
+  - .bundle/
+  - .github/
+  - .sass-cache/
+  - .jekyll-cache/
+  - .jekyll-metadata

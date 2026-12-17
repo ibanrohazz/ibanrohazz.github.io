@@ -1,0 +1,61 @@
+/* Rouge GitHub Dark Syntax Highlighting */
+.highlight {
+  .c,
+  .c1,
+  .cm,
+  .cp,
+  .cs {
+    color: #8b949e;
+    font-style: italic;
+  }
+  .k,
+  .kc,
+  .kd,
+  .kn,
+  .kp,
+  .kr,
+  .kt {
+    color: #ff7b72;
+  }
+  .s,
+  .s1,
+  .s2,
+  .sb,
+  .sc,
+  .sd,
+  .se,
+  .sh,
+  .si,
+  .sr,
+  .ss,
+  .sx {
+    color: #a5d6ff;
+  }
+  .m,
+  .mf,
+  .mh,
+  .mi,
+  .mo,
+  .il {
+    color: #79c0ff;
+  }
+  .nf,
+  .nc,
+  .nn,
+  .nx {
+    color: #d2a8ff;
+  }
+  .na,
+  .nb,
+  .no,
+  .nv {
+    color: #79c0ff;
+  }
+  .o,
+  .ow {
+    color: #ff7b72;
+  }
+  .err {
+    color: #ffa198;
+  }
+}
