@@ -35,5 +35,17 @@
         {{ author.github }}
       </a>
     </div>
+    {% if author.socials.linkedin %}
+    <div class="author-detail-row">
+      {% include icon.html name="linkedin" class="author-detail-icon" %}
+      <a
+        href="{{ author.socials.linkedin }}"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        in/ivanrojasrit
+      </a>
+    </div>
+    {% endif %}
   </div>
 </div>

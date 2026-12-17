@@ -7,7 +7,7 @@ image: "/Author.jpg"
 
 intro:
   title: "👋 Hello, I'm Ivan Rojas!"
-  bio: "Welcome! I'm a BS/MS Software Engineering student and Teaching Assistant at RIT researching LLM applications in municipal SCADA pipelines. This portfolio is a curated glance of my experience as a problem-solver, engineer, and creative."
+  bio: "I'm a BS/MS Software Engineering Student and Teaching Assistant at RIT researching LLM applications in municipal SCADA pipelines. "
   scroller:
     - "engineer."
     - "geek."
