@@ -1,0 +1,22 @@
+---
+layout: default
+title: "Projects"
+description: "Some of the projects developed by Ivan Rojas"
+permalink: /projects/
+---
+<div class="projects-wrapper">
+  <div class="projects-header">
+    <h1 class="projects-title">Projects</h1>
+    <p class="projects-subtitle">
+      Some of the projects that I have developed and co-developed.
+    </p>
+    {% include wip.html %}
+  </div>
+  <div class="projects-content">
+    <div class="projects-grid">
+      {% for project in site.data.projects %}
+        {% include project_card.html project=project %}
+      {% endfor %}
+    </div>
+  </div>
+</div>

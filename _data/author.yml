@@ -1,0 +1,89 @@
+name: "Ivan Rojas"
+position: "Software Engineering Student"
+email: "itr5720@g.rit.edu"
+location: "Schenectady, NY"
+github: "ibanrohazz"
+image: "/Author.jpg"
+
+intro:
+  title: "👋 Hello, I'm Ivan Rojas!"
+  bio: "Welcome! This portfolio is a curated glance of my experience as a problem-solver, engineer, and creative."
+  scroller:
+    - "engineer."
+    - "geek."
+    - "hiker."
+    - "gamer."
+
+socials:
+  github: "https://github.com/ibanrohazz"
+  linkedin: "https://www.linkedin.com/in/ivanrojasrit/"
+
+expertises:
+  - category: "Web Development"
+    items:
+      - name: "Bootstrap"
+        icon: "bootstrap.svg"
+      - name: "Tailwind"
+        icon: "tailwindcss.svg"
+      - name: "Javascript"
+        icon: "javascript.svg"
+      - name: "VueJS"
+        icon: "vuejs.svg"
+      - name: "Nuxt 3"
+        icon: "nuxt.svg"
+      - name: "Laravel"
+        icon: "laravel.svg"
+      - name: "NodeJs"
+        icon: "node.svg"
+  - category: "Embedded Development"
+    items:
+      - name: "C++"
+        icon: "c.svg"
+      - name: "STM"
+        icon: "st-microelectronics-1.svg"
+      - name: "Arduino"
+        icon: "arduino-1.svg"
+  - category: "Programming Languages"
+    items:
+      - name: "Python"
+        icon: "python-original.svg"
+      - name: "Java"
+        icon: "java-original.svg"
+      - name: "C"
+        icon: "c-plain.svg"
+  - category: "Design Software"
+    items:
+      - name: "VS Code"
+        icon: "vscode.svg"
+
+timeline:
+  - icon: "briefcase"
+    currently: true
+    title: "Seasonal Engineering Co-Op Intern"
+    subtitle: "September 2025 - Current"
+    description: "Collaborated and assisted engineering, management, and contracted staff in updating SCADA systems. Additionally assisted in the digitization of reports and documents into a SharePoint centered system"
+  - icon: "briefcase"
+    currently: false
+    title: "Software Engineering Co-Op (SCOOP) Intern"
+    subtitle: "May 2025 - September 2025"
+    description: "Inconsistent and slow developer workflows hampered development leading to delays in onboarding, testing, and sandbox-live version discrepancies. Collaborated with a partner to redesign processes which significantly improved test data and feature validation.<br>• Reduced onboarding friction with comprehensive test case documentation<br>• Improved mock data coverage realism for better QA accuracy<br>• Identified and patched critical issues to produce a viable application for release"
+  - icon: "briefcase"
+    currently: false
+    title: "Rochester Institute of Technology Student Employee"
+    subtitle: "September 2023 - May 2025"
+    description: "Maintained a productive work environment with other students employees through effective communication and collaboration"
+  - icon: "briefcase"
+    currently: false
+    title: "DoorDasher"
+    subtitle: "2021 - 2024"
+    description: "Maintained a five star rating for over 500 deliveries and received 5 “Above and Beyond” ratings, through effective and efficient customer service and customer communication"
+  - icon: "academy"
+    currently: true
+    title: "Rochester Institute of Technology Student"
+    subtitle: "2021 - Current"
+    description: "Pursing a Bachelor's of Science and Master's of Science in Software Engineering"
+  - icon: "home"
+    currently: false
+    title: "Born in 2003, October"
+    subtitle: "Cavite, Philippines"
+    description: "TCOW metric starts here."

@@ -1,0 +1,12 @@
+{% assign intro = site.data.author.intro %}
+<div class="author-intro">
+  <h2 class="intro-heading">
+    {{ intro.title }}
+  </h2>
+  <div class="intro-scroller-wrap">
+    {% include scroller.html %}
+  </div>
+  <p class="intro-bio">
+    {{ intro.bio }}
+  </p>
+</div>

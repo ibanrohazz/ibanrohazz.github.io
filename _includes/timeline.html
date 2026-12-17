@@ -1,0 +1,19 @@
+<div class="timeline-section">
+  <ol class="timeline-list">
+    {% for entry in site.data.author.timeline %}
+    <li class="timeline-item">
+      <span class="timeline-marker">
+        {% include icon.html name=entry.icon class="timeline-icon" %}
+      </span>
+      <h3 class="timeline-title">
+        {{ entry.title }}
+        {% if entry.currently %}
+        <span class="badge-current">Current</span>
+        {% endif %}
+      </h3>
+      <time class="timeline-subtitle">{{ entry.subtitle }}</time>
+      <p class="timeline-description">{{ entry.description }}</p>
+    </li>
+    {% endfor %}
+  </ol>
+</div>

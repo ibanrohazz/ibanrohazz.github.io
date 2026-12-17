@@ -1,0 +1,45 @@
+{% assign author = site.data.author %}
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-socials">
+      {% if author.socials.github %}
+      <a
+        class="footer-social-link"
+        target="_blank"
+        rel="noopener noreferrer"
+        href="{{ author.socials.github }}"
+        aria-label="GitHub"
+      >
+        {% include icon.html name="github" class="footer-icon" %}
+      </a>
+      {% endif %}
+      {% if author.socials.linkedin %}
+      <a
+        class="footer-social-link"
+        target="_blank"
+        rel="noopener noreferrer"
+        href="{{ author.socials.linkedin }}"
+        aria-label="LinkedIn"
+      >
+        {% include icon.html name="linkedin" class="footer-icon" %}
+      </a>
+      {% endif %}
+      {% if author.email %}
+      <a
+        class="footer-social-link"
+        href="mailto:{{ author.email }}"
+        aria-label="Email"
+      >
+        {% include icon.html name="mail" class="footer-icon" %}
+      </a>
+      {% endif %}
+    </div>
+    <div class="footer-meta">
+      <div>Copyright &copy; {{ "now" | date: "%Y" }}</div>
+      <div>&bull;</div>
+      <a href="{{ '/' | relative_url }}">
+        {{ author.name }}'s blog - {{ site.slogan }}
+      </a>
+    </div>
+  </div>
+</footer>

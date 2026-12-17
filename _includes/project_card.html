@@ -1,0 +1,48 @@
+{% assign project = include.project %}
+<div class="project-card-col">
+  <div class="project-card">
+    <div class="project-card-body">
+      <div class="project-card-top">
+        <div class="project-folder">
+          {% include icon.html name="folder" class="project-folder-icon" %}
+        </div>
+        <div class="project-links">
+          {% if project.href and project.href != "" and project.href != "#" %}
+          <a
+            class="project-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            href="{{ project.href }}"
+            aria-label="External link for {{ project.title }}"
+          >
+            {% include icon.html name="external" class="project-link-icon" %}
+          </a>
+          {% endif %}
+          {% if project.github and project.github != "" and project.github != "#" %}
+          <a
+            class="project-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            href="{{ project.github }}"
+            aria-label="GitHub repository for {{ project.title }}"
+          >
+            {% include icon.html name="github" class="project-link-icon" %}
+          </a>
+          {% endif %}
+        </div>
+      </div>
+      <h2 class="project-title">
+        {{ project.title }}
+        {% if project.current %}
+        <span class="badge-project-current">Current</span>
+        {% endif %}
+      </h2>
+      <p class="project-description">
+        {{ project.description }}
+      </p>
+      <div class="project-tech">
+        {{ project.tech | join: " • " }}
+      </div>
+    </div>
+  </div>
+</div>
