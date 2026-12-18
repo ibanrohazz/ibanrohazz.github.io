@@ -66,28 +66,67 @@ expertises:
       - name: "FactoryTalk View"
 
 timeline:
-  - icon: "briefcase"
+  - branch: "work"
+    ref: "HEAD -> work"
+    icon: "briefcase"
     currently: true
+    main_top: true
+    main_bottom: true
+    work_top: false
+    work_bottom: true
     title: "Teaching Assistant — Rochester Institute of Technology"
     subtitle: "Sep. 2026 – May 2027"
     description: "• <strong>SWEN 711 (Self-Adaptive Software Systems):</strong> Graded graduate assignments and provided clear, practical feedback on coursework covering reinforcement learning.<br>• <strong>SWEN 514 (Engineering Cloud Software Systems):</strong> Selected to support the upcoming course focused on designing, deploying, and running software applications in the cloud."
-  - icon: "briefcase"
+  - branch: "work"
+    icon: "briefcase"
     currently: false
+    main_top: true
+    main_bottom: true
+    work_top: true
+    work_bottom: true
     title: "SCADA and Industrial Control Systems Intern — City of Albany Water Department"
     subtitle: "Sep. 2025 – Aug. 2026"
     description: "• Automated water treatment data collection with SharePoint and Power Automate to make daily monitoring easier.<br>• Built a Canary Labs Historian data-trending package to chart operational metrics that were previously hidden.<br>• Helped complete a system-wide upgrade to the city's industrial control system."
-  - icon: "briefcase"
+  - branch: "main"
+    ref: "HEAD -> main"
+    icon: "academy"
+    currently: true
+    main_top: true
+    main_bottom: true
+    work_top: true
+    work_bottom: true
+    title: "M.S. in Software Engineering — Rochester Institute of Technology"
+    subtitle: "Aug. 2025 – May 2027 · GPA: 3.8"
+    description: "Researching LLM applications in municipal SCADA pipelines."
+  - branch: "work"
+    icon: "briefcase"
     currently: false
+    main_top: true
+    main_bottom: true
+    work_top: true
+    work_bottom: false
+    fork_from_main: true
     title: "Software Engineer — Rochester Institute of Technology"
     subtitle: "May 2025 – Sep. 2025"
     description: "• Engaged in the full software development life cycle, including design, implementation, testing, and deployment, contributing to continuous process improvement and troubleshooting technical issues.<br>• Collaborated clearly with other student employees to keep projects running smoothly."
-  - icon: "academy"
+  - branch: "main"
+    icon: "academy"
     currently: true
-    title: "Rochester Institute of Technology — M.S. & B.S. in Software Engineering"
-    subtitle: "Aug. 2021 – May 2027"
-    description: "• <strong>M.S. in Software Engineering</strong> (Aug. 2025 – May 2027, GPA: 3.8) — Researching LLM applications in municipal SCADA pipelines.<br>• <strong>B.S. in Software Engineering</strong> (Aug. 2021 – May 2027, GPA: 3.31)."
-  - icon: "home"
+    main_top: true
+    main_bottom: true
+    work_top: false
+    work_bottom: false
+    title: "B.S. in Software Engineering — Rochester Institute of Technology"
+    subtitle: "Aug. 2021 – May 2027 · GPA: 3.31"
+    description: "Pursuing a Bachelor of Science in Software Engineering alongside the accelerated M.S. program."
+  - branch: "main"
+    ref: "init"
+    icon: "home"
     currently: false
+    main_top: true
+    main_bottom: false
+    work_top: false
+    work_bottom: false
     title: "Born in 2003, October"
     subtitle: "Cavite, Philippines"
     description: "TCOW metric starts here."
