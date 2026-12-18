@@ -8,13 +8,13 @@ permalink: /projects/
   <div class="projects-header">
     <h1 class="projects-title">Projects</h1>
     <p class="projects-subtitle">
-      Some of the projects that I have developed and co-developed.
+      Some of the projects that I have developed and co-developed. Select any project to read more about the architecture, challenges, and results.
     </p>
-    {% include wip.html %}
   </div>
   <div class="projects-content">
     <div class="projects-grid">
-      {% for project in site.data.projects %}
+      {% assign sorted_projects = site.projects | sort: "order" %}
+      {% for project in sorted_projects %}
         {% include project_card.html project=project %}
       {% endfor %}
     </div>

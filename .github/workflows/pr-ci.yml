@@ -1,0 +1,93 @@
+name: PR CI - Build, Test & Deployment Verification
+
+on:
+  pull_request:
+    branches: ["main"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: "pr-ci-${{ github.ref }}"
+  cancel-in-progress: true
+
+jobs:
+  test-build:
+    name: Build & Validate Site
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.4"
+          bundler-cache: true
+
+      - name: Build and validate with Jekyll & Rake
+        env:
+          JEKYLL_ENV: production
+        run: bundle exec rake test
+
+      - name: Upload built _site artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-preview-pr-${{ github.event.pull_request.number }}
+          path: "_site"
+          retention-days: 7
+
+  test-deploy:
+    name: Test Static Deployment
+    needs: test-build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download built _site artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: site-preview-pr-${{ github.event.pull_request.number }}
+          path: "_site"
+
+      - name: Smoke-test deployed static site over HTTP
+        run: |
+          python3 -m http.server 4000 --directory _site &
+          SERVER_PID=$!
+          trap "kill $SERVER_PID 2>/dev/null || true" EXIT
+
+          for i in $(seq 1 20); do
+            if curl -fsS http://127.0.0.1:4000/ >/dev/null; then
+              break
+            fi
+            sleep 0.5
+          done
+
+          ROUTES=(
+            "/"
+            "/projects/"
+            "/projects/redcom-ai-module/"
+            "/projects/canary-labs-axiom-integration/"
+            "/projects/se-senior-project-portal/"
+            "/projects/news-ai/"
+            "/projects/one-stop-shop/"
+            "/assets/css/main.css"
+            "/Author.jpg"
+            "/Resume.pdf"
+            "/favicon.ico"
+            "/sitemap.xml"
+          )
+
+          echo "### PR Deployment Smoke Test" >> "$GITHUB_STEP_SUMMARY"
+          echo "| Route | Status | Bytes |" >> "$GITHUB_STEP_SUMMARY"
+          echo "| --- | --- | --- |" >> "$GITHUB_STEP_SUMMARY"
+
+          for route in "${ROUTES[@]}"; do
+            RESULT=$(curl -sS -o /dev/null -w "%{http_code} %{size_download}" "http://127.0.0.1:4000${route}")
+            CODE=$(echo "$RESULT" | awk '{print $1}')
+            BYTES=$(echo "$RESULT" | awk '{print $2}')
+            echo "Checked ${route} -> HTTP ${CODE} (${BYTES} bytes)"
+            echo "| \`${route}\` | \`${CODE}\` | ${BYTES} |" >> "$GITHUB_STEP_SUMMARY"
+            if [ "$CODE" != "200" ] || [ "$BYTES" -eq 0 ]; then
+              echo "::error::Route ${route} failed deployment check (HTTP ${CODE}, ${BYTES} bytes)"
+              exit 1
+            fi
+          done
