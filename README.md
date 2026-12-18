@@ -60,6 +60,7 @@ The test suite builds the site with strict front matter validation and validates
 bundle exec rake test
 ```
 
-## Deployment
+## Deployment & CI
 
-Pushes to `main` automatically run the GitHub Actions workflow in [.github/workflows/jekyll.yml](.github/workflows/jekyll.yml), which builds the site, runs `bundle exec rake test`, and deploys `_site/` to GitHub Pages. Pull requests targeting `main` run the build and test checks without deploying.
+- **Pull Requests** targeting `main` run [.github/workflows/pr-ci.yml](.github/workflows/pr-ci.yml), which executes `bundle exec rake test`, uploads the built `_site/` preview artifact, and runs an HTTP deployment smoke test against all key routes with a summary table in the workflow run.
+- **Pushes to `main`** run [.github/workflows/jekyll.yml](.github/workflows/jekyll.yml), which builds, tests, and deploys `_site/` to GitHub Pages.
