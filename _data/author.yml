@@ -83,67 +83,110 @@ expertises:
         icon: "factorytalk.svg"
 
 timeline:
-  - branch: "work"
-    ref: "HEAD -> work"
+  - branch: "education"
+    ref: "HEAD -> education"
+    icon: "academy"
+    currently: true
+    main_top: true
+    main_bottom: true
+    edu_top: false
+    edu_bottom: true
+    exp_top: false
+    exp_bottom: false
+    title: "Pursuing B.S. & M.S. in Software Engineering — Rochester Institute of Technology"
+    subtitle: "Present · Expected May 2027"
+    description: "• <strong>M.S. in Software Engineering</strong> (GPA: 3.67) — Researching LLM applications in municipal SCADA pipelines.<br>• <strong>B.S. in Software Engineering</strong> (GPA: 3.33) — Accelerated dual-degree program."
+  - branch: "experience"
+    ref: "HEAD -> experience"
     icon: "briefcase"
     currently: true
     main_top: true
     main_bottom: true
-    work_top: false
-    work_bottom: true
+    edu_top: true
+    edu_bottom: true
+    exp_top: false
+    exp_bottom: true
     title: "Teaching Assistant — Rochester Institute of Technology"
     subtitle: "Sep. 2026 – May 2027"
     description: "• <strong>SWEN 711 (Self-Adaptive Software Systems):</strong> Graded graduate assignments and provided clear, practical feedback on coursework covering reinforcement learning.<br>• <strong>SWEN 514 (Engineering Cloud Software Systems):</strong> Selected to support the upcoming course focused on designing, deploying, and running software applications in the cloud."
-  - branch: "work"
+  - branch: "experience"
+    ref: "project"
+    icon: "folder"
+    currently: true
+    main_top: true
+    main_bottom: true
+    edu_top: true
+    edu_bottom: true
+    exp_top: true
+    exp_bottom: true
+    title: "REDCOM Artificial Intelligence Module"
+    subtitle: "Aug. 2026 – Present"
+    description: "Adding modular AI translation and hands-free voice radio controls to REDCOM's Sigma Command & Control platform using Azure AI, Sigma REST APIs, FFmpeg, and local Whisper.cpp fallback."
+    link: "/projects/redcom-ai-module/"
+    link_label: "Read project write-up"
+  - branch: "experience"
     icon: "briefcase"
     currently: false
     main_top: true
     main_bottom: true
-    work_top: true
-    work_bottom: true
+    edu_top: true
+    edu_bottom: true
+    exp_top: true
+    exp_bottom: true
     title: "SCADA and Industrial Control Systems Intern — City of Albany Water Department"
     subtitle: "Sep. 2025 – Aug. 2026"
     description: "• Automated water treatment data collection with SharePoint and Power Automate to make daily monitoring easier.<br>• Built a Canary Labs Historian data-trending package to chart operational metrics that were previously hidden.<br>• Helped complete a system-wide upgrade to the city's industrial control system."
-  - branch: "main"
-    ref: "HEAD -> main"
+  - branch: "education"
     icon: "academy"
-    currently: true
+    currently: false
+    compact: true
     main_top: true
     main_bottom: true
-    work_top: true
-    work_bottom: true
-    title: "M.S. in Software Engineering — Rochester Institute of Technology"
-    subtitle: "Aug. 2025 – May 2027 · GPA: 3.8"
-    description: "Researching LLM applications in municipal SCADA pipelines."
-  - branch: "work"
+    edu_top: true
+    edu_bottom: true
+    exp_top: true
+    exp_bottom: true
+    title: "Started M.S. in Software Engineering — Rochester Institute of Technology"
+    subtitle: "Aug. 2025"
+    description: "Began graduate coursework and research in the accelerated BS/MS Software Engineering track."
+  - branch: "experience"
     icon: "briefcase"
     currently: false
     main_top: true
     main_bottom: true
-    work_top: true
-    work_bottom: false
-    fork_from_main: true
+    edu_top: true
+    edu_bottom: true
+    exp_top: true
+    exp_bottom: false
+    fork_exp_from_main: true
     title: "Software Engineer — Rochester Institute of Technology"
     subtitle: "May 2025 – Sep. 2025"
     description: "• Engaged in the full software development life cycle, including design, implementation, testing, and deployment, contributing to continuous process improvement and troubleshooting technical issues.<br>• Collaborated clearly with other student employees to keep projects running smoothly."
-  - branch: "main"
+  - branch: "education"
     icon: "academy"
-    currently: true
+    currently: false
+    compact: true
     main_top: true
     main_bottom: true
-    work_top: false
-    work_bottom: false
-    title: "B.S. in Software Engineering — Rochester Institute of Technology"
-    subtitle: "Aug. 2021 – May 2027 · GPA: 3.31"
-    description: "Pursuing a Bachelor of Science in Software Engineering alongside the accelerated M.S. program."
+    edu_top: true
+    edu_bottom: false
+    fork_edu_from_main: true
+    exp_top: false
+    exp_bottom: false
+    title: "Started B.S. in Software Engineering — Rochester Institute of Technology"
+    subtitle: "Aug. 2021"
+    description: "Enrolled at RIT in Software Engineering."
   - branch: "main"
     ref: "init"
     icon: "home"
     currently: false
+    compact: true
     main_top: true
     main_bottom: false
-    work_top: false
-    work_bottom: false
+    edu_top: false
+    edu_bottom: false
+    exp_top: false
+    exp_bottom: false
     title: "Born in 2003, October"
     subtitle: "Cavite, Philippines"
     description: "TCOW metric starts here."

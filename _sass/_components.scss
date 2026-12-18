@@ -219,27 +219,6 @@
   flex-shrink: 0;
 }
 
-.author-resume-row {
-  margin-top: 1rem;
-}
-
-.author-resume-btn {
-  display: inline-block;
-  padding: 0.45rem 0.9rem;
-  font-size: 0.875rem;
-  font-weight: 600;
-  color: #4f46e5;
-  background-color: #eef2ff;
-  border: 1px solid #c7d2fe;
-  border-radius: 0.5rem;
-  transition: background-color 0.15s ease, color 0.15s ease;
-
-  &:hover {
-    background-color: #4f46e5;
-    color: #ffffff;
-  }
-}
-
 /* Author Intro & Scroller */
 .author-intro {
   margin-bottom: 1.5rem;
@@ -422,7 +401,11 @@
     background-color: #4f46e5;
   }
 
-  &--work {
+  &--education {
+    background-color: #f76902;
+  }
+
+  &--experience {
     background-color: #059669;
   }
 }
@@ -437,15 +420,15 @@
 
 .git-row {
   display: grid;
-  grid-template-columns: 56px 1fr;
+  grid-template-columns: 76px 1fr;
   gap: 0.5rem;
   position: relative;
 }
 
 .git-rail {
   position: relative;
-  width: 56px;
-  min-height: 56px;
+  width: 76px;
+  min-height: 60px;
 }
 
 .git-line {
@@ -454,12 +437,17 @@
   transform: translateX(-50%);
 
   &--main {
-    left: 16px;
+    left: 12px;
     background-color: #4f46e5;
   }
 
-  &--work {
-    left: 40px;
+  &--education {
+    left: 34px;
+    background-color: #f76902;
+  }
+
+  &--experience {
+    left: 56px;
     background-color: #059669;
   }
 
@@ -473,8 +461,12 @@
     bottom: 0;
   }
 
-  &--fade-top {
+  &--fade-main {
     background: linear-gradient(to bottom, transparent, #4f46e5);
+  }
+
+  &--fade-education {
+    background: linear-gradient(to bottom, transparent, #f76902);
   }
 }
 
@@ -482,10 +474,36 @@
   position: absolute;
   top: 0;
   left: 0;
-  width: 56px;
-  height: 56px;
+  width: 76px;
+  height: 60px;
   overflow: visible;
   pointer-events: none;
+}
+
+.git-connector {
+  position: absolute;
+  top: 14px;
+  right: -2px;
+  height: 0;
+  border-top: 2px dashed;
+  opacity: 0.65;
+  z-index: 1;
+  pointer-events: none;
+
+  &--main {
+    left: 12px;
+    border-top-color: #4f46e5;
+  }
+
+  &--education {
+    left: 34px;
+    border-top-color: #f76902;
+  }
+
+  &--experience {
+    left: 56px;
+    border-top-color: #059669;
+  }
 }
 
 .git-node {
@@ -502,24 +520,35 @@
   box-shadow: 0 0 0 4px #ffffff;
 
   &--main {
-    left: 16px;
+    left: 12px;
     background-color: #e0e7ff;
     border: 2px solid #4f46e5;
     color: #4338ca;
   }
 
-  &--work {
-    left: 40px;
+  &--education {
+    left: 34px;
+    background-color: #fff3e8;
+    border: 2px solid #f76902;
+    color: #c75300;
+  }
+
+  &--experience {
+    left: 56px;
     background-color: #d1fae5;
     border: 2px solid #059669;
     color: #047857;
   }
 
-  &.is-current {
-    box-shadow: 0 0 0 3px #ffffff, 0 0 0 5px rgba(99, 102, 241, 0.25);
+  &--main.is-current {
+    box-shadow: 0 0 0 3px #ffffff, 0 0 0 5px rgba(79, 70, 229, 0.25);
   }
 
-  &--work.is-current {
+  &--education.is-current {
+    box-shadow: 0 0 0 3px #ffffff, 0 0 0 5px rgba(247, 105, 2, 0.25);
+  }
+
+  &--experience.is-current {
     box-shadow: 0 0 0 3px #ffffff, 0 0 0 5px rgba(5, 150, 105, 0.25);
   }
 }
@@ -532,6 +561,31 @@
 .git-commit {
   padding-bottom: 1.75rem;
   min-width: 0;
+
+  &--compact {
+    padding-bottom: 1.25rem;
+  }
+}
+
+.git-title-link {
+  transition: color 0.15s ease;
+
+  &:hover {
+    color: #059669;
+  }
+}
+
+.git-commit-link {
+  display: inline-block;
+  margin-top: 0.4rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #059669;
+
+  &:hover {
+    color: #047857;
+    text-decoration: underline;
+  }
 }
 
 .git-row:last-child .git-commit {
@@ -559,7 +613,13 @@
     border: 1px solid #c7d2fe;
   }
 
-  &--work {
+  &--education {
+    background-color: #fff3e8;
+    color: #c75300;
+    border: 1px solid #fbd0a8;
+  }
+
+  &--experience {
     background-color: #ecfdf5;
     color: #065f46;
     border: 1px solid #a7f3d0;

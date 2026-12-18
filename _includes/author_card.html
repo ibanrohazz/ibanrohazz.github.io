@@ -47,13 +47,13 @@
       </a>
     </div>
     {% endif %}
-    <div class="author-resume-row">
+    <div class="author-detail-row">
+      {% include icon.html name="file-download" class="author-detail-icon" %}
       <a
         href="{{ '/Resume.pdf' | relative_url }}"
         download="Ivan_Rojas_Resume.pdf"
-        class="author-resume-btn"
       >
-        Download Resume (PDF)
+        Resume
       </a>
     </div>
   </div>
