@@ -20,10 +20,13 @@ task test: :build do
   required_files = %w[
     index.html
     projects/index.html
-    blog/index.html
+    projects/redcom-ai-module/index.html
+    projects/canary-labs-axiom-integration/index.html
+    projects/se-senior-project-portal/index.html
+    projects/news-ai/index.html
+    projects/one-stop-shop/index.html
     404.html
     assets/css/main.css
-    feed.xml
     sitemap.xml
     Author.jpg
     Resume.pdf

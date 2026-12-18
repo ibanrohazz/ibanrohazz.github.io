@@ -1,0 +1,94 @@
+---
+layout: default
+---
+{% assign author = site.data.author %}
+<article class="project-detail">
+  <div class="project-detail-back">
+    <a href="{{ '/projects/' | relative_url }}" class="project-back-link">
+      &larr; Back to Projects
+    </a>
+  </div>
+
+  <header class="project-detail-header">
+    {% if page.timeframe %}
+    <p class="project-detail-date">
+      {{ page.timeframe }}
+      {% if page.current %}
+      <span class="badge-project-current">Current</span>
+      {% endif %}
+    </p>
+    {% endif %}
+
+    <h1 class="project-detail-title">{{ page.title }}</h1>
+
+    <div class="project-detail-author">
+      <img
+        src="{{ author.image | relative_url }}"
+        loading="lazy"
+        alt="{{ author.name }}"
+        class="post-author-avatar"
+      />
+      <div>
+        <div class="post-author-name">{{ author.name }}</div>
+        {% if author.socials.linkedin %}
+        <a
+          target="_blank"
+          rel="noopener noreferrer"
+          href="{{ author.socials.linkedin }}"
+          class="post-author-link"
+        >
+          @{{ author.github }}
+        </a>
+        {% endif %}
+      </div>
+    </div>
+
+    {% if page.tech and page.tech.size > 0 %}
+    <div class="project-detail-tags">
+      {% include icon.html name="tag" class="project-tag-icon" %}
+      {% for t in page.tech %}
+      <span class="project-tag">{{ t }}</span>
+      {% endfor %}
+    </div>
+    {% endif %}
+
+    {% if page.github or page.href %}
+    <div class="project-detail-actions">
+      {% if page.github and page.github != "" %}
+      <a
+        href="{{ page.github }}"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="project-action-btn"
+      >
+        {% include icon.html name="github" class="project-action-icon" %}
+        <span>View on GitHub</span>
+      </a>
+      {% endif %}
+      {% if page.href and page.href != "" and page.href != "#" %}
+      <a
+        href="{{ page.href }}"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="project-action-btn project-action-btn--secondary"
+      >
+        {% include icon.html name="external" class="project-action-icon" %}
+        <span>Project Link</span>
+      </a>
+      {% endif %}
+    </div>
+    {% endif %}
+  </header>
+
+  {% if page.image and page.image != "" %}
+  <img
+    class="project-detail-hero"
+    src="{{ page.image | relative_url }}"
+    alt="{{ page.title | escape }}"
+  />
+  {% endif %}
+
+  <div class="prose project-detail-content">
+    {{ content }}
+  </div>
+</article>

@@ -31,17 +31,31 @@
           {% endif %}
         </div>
       </div>
+
+      {% if project.timeframe %}
+      <div class="project-timeframe">{{ project.timeframe }}</div>
+      {% endif %}
+
       <h2 class="project-title">
-        {{ project.title }}
+        <a href="{{ project.url | relative_url }}" class="project-title-link">
+          {{ project.title }}
+        </a>
         {% if project.current %}
         <span class="badge-project-current">Current</span>
         {% endif %}
       </h2>
+
       <p class="project-description">
         {{ project.description }}
       </p>
-      <div class="project-tech">
-        {{ project.tech | join: " • " }}
+
+      <div class="project-card-footer">
+        <div class="project-tech">
+          {{ project.tech | join: " • " }}
+        </div>
+        <a href="{{ project.url | relative_url }}" class="project-read-more">
+          Read more &rarr;
+        </a>
       </div>
     </div>
   </div>
