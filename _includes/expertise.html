@@ -1,20 +1,26 @@
-<div class="expertise-section">
+<section class="expertise-section" aria-labelledby="skills-heading">
+  <h2 id="skills-heading" class="home-section-heading">Technical Skills</h2>
   {% for group in site.data.author.expertises %}
   <div class="expertise-group">
-    <h2 class="expertise-heading">{{ group.category }}</h2>
+    <h3 class="expertise-heading">{{ group.category }}</h3>
     <ul class="expertise-list">
       {% for item in group.items %}
       <li class="expertise-item">
-        <img
-          src="{{ '/assets/devicon/' | append: item.icon | relative_url }}"
-          alt="{{ item.name }}"
-          title="{{ item.name }}"
-          class="expertise-icon"
-          loading="lazy"
-        />
+        <span class="skill-chip">
+          {% if item.icon %}
+          <img
+            src="{{ '/assets/devicon/' | append: item.icon | relative_url }}"
+            alt=""
+            aria-hidden="true"
+            class="skill-chip-icon"
+            loading="lazy"
+          />
+          {% endif %}
+          <span>{{ item.name }}</span>
+        </span>
       </li>
       {% endfor %}
     </ul>
   </div>
   {% endfor %}
-</div>
+</section>

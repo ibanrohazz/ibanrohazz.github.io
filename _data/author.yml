@@ -1,13 +1,13 @@
 name: "Ivan Rojas"
-position: "Software Engineering Student"
-email: "itr5720@g.rit.edu"
-location: "Schenectady, NY"
+position: "BS/MS Software Engineering Student & TA"
+email: "itr5720@rit.edu"
+location: "Rochester, NY"
 github: "ibanrohazz"
 image: "/Author.jpg"
 
 intro:
   title: "👋 Hello, I'm Ivan Rojas!"
-  bio: "Welcome! This portfolio is a curated glance of my experience as a problem-solver, engineer, and creative."
+  bio: "I'm a BS/MS Software Engineering Student and Teaching Assistant at RIT researching LLM applications in municipal SCADA pipelines. "
   scroller:
     - "engineer."
     - "geek."
@@ -19,71 +19,131 @@ socials:
   linkedin: "https://www.linkedin.com/in/ivanrojasrit/"
 
 expertises:
-  - category: "Web Development"
+  - category: "Languages"
     items:
-      - name: "Bootstrap"
-        icon: "bootstrap.svg"
-      - name: "Tailwind"
-        icon: "tailwindcss.svg"
-      - name: "Javascript"
+      - name: "JavaScript"
         icon: "javascript.svg"
-      - name: "VueJS"
-        icon: "vuejs.svg"
-      - name: "Nuxt 3"
-        icon: "nuxt.svg"
-      - name: "Laravel"
-        icon: "laravel.svg"
-      - name: "NodeJs"
-        icon: "node.svg"
-  - category: "Embedded Development"
-    items:
-      - name: "C++"
-        icon: "c.svg"
-      - name: "STM"
-        icon: "st-microelectronics-1.svg"
-      - name: "Arduino"
-        icon: "arduino-1.svg"
-  - category: "Programming Languages"
-    items:
       - name: "Python"
         icon: "python-original.svg"
       - name: "Java"
         icon: "java-original.svg"
       - name: "C"
         icon: "c-plain.svg"
-  - category: "Design Software"
+      - name: "C++"
+        icon: "c.svg"
+      - name: "HTML"
+        icon: "html.svg"
+      - name: "CSS"
+        icon: "css3-original.svg"
+      - name: "C#"
+        icon: "csharp-original.svg"
+      - name: "SQL (SQLite3)"
+        icon: "sqlite-original.svg"
+      - name: "Bash / PowerShell"
+        icon: "bash-original.svg"
+  - category: "Frameworks"
+    items:
+      - name: "React"
+        icon: "react-original.svg"
+      - name: "Node.js"
+        icon: "node.svg"
+      - name: "TailwindCSS"
+        icon: "tailwindcss.svg"
+      - name: "Express.js"
+        icon: "express-original.svg"
+      - name: "Next.js"
+        icon: "nextjs-original.svg"
+      - name: "Flask"
+        icon: "flask-original.svg"
+      - name: "FastAPI"
+        icon: "fastapi-original.svg"
+      - name: "Material-UI"
+        icon: "materialui-original.svg"
+  - category: "Developer Tools"
     items:
       - name: "VS Code"
         icon: "vscode.svg"
+      - name: "GitHub Actions"
+        icon: "githubactions-original.svg"
+      - name: "Docker"
+        icon: "docker-original.svg"
+      - name: "Microsoft Power Automate"
+        icon: "powerautomate.svg"
+      - name: "SharePoint"
+        icon: "sharepoint.svg"
+      - name: "Canary Labs Historian"
+        icon: "canary-historian.svg"
+      - name: "Google Cloud Platform"
+        icon: "googlecloud-original.svg"
+      - name: "Visual Studio"
+        icon: "visualstudio-original.svg"
+      - name: "Studio 5000"
+        icon: "studio5000.svg"
+      - name: "FactoryTalk View"
+        icon: "factorytalk.svg"
 
 timeline:
-  - icon: "briefcase"
+  - branch: "work"
+    ref: "HEAD -> work"
+    icon: "briefcase"
     currently: true
-    title: "Seasonal Engineering Co-Op Intern"
-    subtitle: "September 2025 - Current"
-    description: "Collaborated and assisted engineering, management, and contracted staff in updating SCADA systems. Additionally assisted in the digitization of reports and documents into a SharePoint centered system"
-  - icon: "briefcase"
+    main_top: true
+    main_bottom: true
+    work_top: false
+    work_bottom: true
+    title: "Teaching Assistant — Rochester Institute of Technology"
+    subtitle: "Sep. 2026 – May 2027"
+    description: "• <strong>SWEN 711 (Self-Adaptive Software Systems):</strong> Graded graduate assignments and provided clear, practical feedback on coursework covering reinforcement learning.<br>• <strong>SWEN 514 (Engineering Cloud Software Systems):</strong> Selected to support the upcoming course focused on designing, deploying, and running software applications in the cloud."
+  - branch: "work"
+    icon: "briefcase"
     currently: false
-    title: "Software Engineering Co-Op (SCOOP) Intern"
-    subtitle: "May 2025 - September 2025"
-    description: "Inconsistent and slow developer workflows hampered development leading to delays in onboarding, testing, and sandbox-live version discrepancies. Collaborated with a partner to redesign processes which significantly improved test data and feature validation.<br>• Reduced onboarding friction with comprehensive test case documentation<br>• Improved mock data coverage realism for better QA accuracy<br>• Identified and patched critical issues to produce a viable application for release"
-  - icon: "briefcase"
-    currently: false
-    title: "Rochester Institute of Technology Student Employee"
-    subtitle: "September 2023 - May 2025"
-    description: "Maintained a productive work environment with other students employees through effective communication and collaboration"
-  - icon: "briefcase"
-    currently: false
-    title: "DoorDasher"
-    subtitle: "2021 - 2024"
-    description: "Maintained a five star rating for over 500 deliveries and received 5 “Above and Beyond” ratings, through effective and efficient customer service and customer communication"
-  - icon: "academy"
+    main_top: true
+    main_bottom: true
+    work_top: true
+    work_bottom: true
+    title: "SCADA and Industrial Control Systems Intern — City of Albany Water Department"
+    subtitle: "Sep. 2025 – Aug. 2026"
+    description: "• Automated water treatment data collection with SharePoint and Power Automate to make daily monitoring easier.<br>• Built a Canary Labs Historian data-trending package to chart operational metrics that were previously hidden.<br>• Helped complete a system-wide upgrade to the city's industrial control system."
+  - branch: "main"
+    ref: "HEAD -> main"
+    icon: "academy"
     currently: true
-    title: "Rochester Institute of Technology Student"
-    subtitle: "2021 - Current"
-    description: "Pursing a Bachelor's of Science and Master's of Science in Software Engineering"
-  - icon: "home"
+    main_top: true
+    main_bottom: true
+    work_top: true
+    work_bottom: true
+    title: "M.S. in Software Engineering — Rochester Institute of Technology"
+    subtitle: "Aug. 2025 – May 2027 · GPA: 3.8"
+    description: "Researching LLM applications in municipal SCADA pipelines."
+  - branch: "work"
+    icon: "briefcase"
     currently: false
+    main_top: true
+    main_bottom: true
+    work_top: true
+    work_bottom: false
+    fork_from_main: true
+    title: "Software Engineer — Rochester Institute of Technology"
+    subtitle: "May 2025 – Sep. 2025"
+    description: "• Engaged in the full software development life cycle, including design, implementation, testing, and deployment, contributing to continuous process improvement and troubleshooting technical issues.<br>• Collaborated clearly with other student employees to keep projects running smoothly."
+  - branch: "main"
+    icon: "academy"
+    currently: true
+    main_top: true
+    main_bottom: true
+    work_top: false
+    work_bottom: false
+    title: "B.S. in Software Engineering — Rochester Institute of Technology"
+    subtitle: "Aug. 2021 – May 2027 · GPA: 3.31"
+    description: "Pursuing a Bachelor of Science in Software Engineering alongside the accelerated M.S. program."
+  - branch: "main"
+    ref: "init"
+    icon: "home"
+    currently: false
+    main_top: true
+    main_bottom: false
+    work_top: false
+    work_bottom: false
     title: "Born in 2003, October"
     subtitle: "Cavite, Philippines"
     description: "TCOW metric starts here."

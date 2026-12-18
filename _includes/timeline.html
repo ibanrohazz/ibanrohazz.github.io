@@ -1,19 +1,64 @@
-<div class="timeline-section">
-  <ol class="timeline-list">
-    {% for entry in site.data.author.timeline %}
-    <li class="timeline-item">
-      <span class="timeline-marker">
-        {% include icon.html name=entry.icon class="timeline-icon" %}
+<section class="timeline-section" aria-labelledby="timeline-heading">
+  <div class="timeline-header-bar">
+    <h2 id="timeline-heading" class="home-section-heading">Experience &amp; Education</h2>
+    <div class="git-legend" aria-label="Timeline branches">
+      <span class="git-legend-item">
+        <span class="git-legend-dot git-legend-dot--main"></span>
+        <code>main</code>
+        <span class="git-legend-label">Education</span>
       </span>
-      <h3 class="timeline-title">
-        {{ entry.title }}
-        {% if entry.currently %}
-        <span class="badge-current">Current</span>
+      <span class="git-legend-item">
+        <span class="git-legend-dot git-legend-dot--work"></span>
+        <code>work</code>
+        <span class="git-legend-label">Experience</span>
+      </span>
+    </div>
+  </div>
+
+  <ol class="git-log">
+    {% for entry in site.data.author.timeline %}
+    {% assign is_first = forloop.first %}
+    <li class="git-row git-row--{{ entry.branch }}">
+      <div class="git-rail" aria-hidden="true">
+        {% if entry.main_top %}
+        <span class="git-line git-line--main git-line--top{% if is_first %} git-line--fade-top{% endif %}"></span>
         {% endif %}
-      </h3>
-      <time class="timeline-subtitle">{{ entry.subtitle }}</time>
-      <p class="timeline-description">{{ entry.description }}</p>
+        {% if entry.main_bottom %}
+        <span class="git-line git-line--main git-line--bottom"></span>
+        {% endif %}
+
+        {% if entry.work_top %}
+        <span class="git-line git-line--work git-line--top"></span>
+        {% endif %}
+        {% if entry.work_bottom %}
+        <span class="git-line git-line--work git-line--bottom"></span>
+        {% endif %}
+
+        {% if entry.fork_from_main %}
+        <svg class="git-curve" viewBox="0 0 56 56" width="56" height="56" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M 40 14 C 40 36, 16 32, 16 56" stroke="#059669" stroke-width="2.5" stroke-linecap="round" />
+        </svg>
+        {% endif %}
+
+        <span class="git-node git-node--{{ entry.branch }}{% if entry.currently %} is-current{% endif %}">
+          {% include icon.html name=entry.icon class="git-node-icon" %}
+        </span>
+      </div>
+
+      <div class="git-commit">
+        <div class="git-commit-meta">
+          {% if entry.ref %}
+          <span class="git-ref git-ref--{{ entry.branch }}">{{ entry.ref }}</span>
+          {% endif %}
+          {% if entry.currently %}
+          <span class="badge-current">Current</span>
+          {% endif %}
+          <time class="git-date">{{ entry.subtitle }}</time>
+        </div>
+        <h3 class="git-title">{{ entry.title }}</h3>
+        <p class="git-description">{{ entry.description }}</p>
+      </div>
     </li>
     {% endfor %}
   </ol>
-</div>
+</section>
