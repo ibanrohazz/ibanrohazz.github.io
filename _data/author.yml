@@ -139,7 +139,8 @@ timeline:
     edu_top: true
     edu_bottom: true
     exp_top: true
-    exp_bottom: true
+    exp_bottom: false
+    fork_exp_from_main: true
     title: "REDCOM Artificial Intelligence Module"
     subtitle: "Aug. 2026 – Present"
     description: "Adding modular AI translation and hands-free voice radio controls to REDCOM's Sigma Command & Control platform using Azure AI, Sigma REST APIs, FFmpeg, and local Whisper.cpp fallback."
@@ -152,8 +153,10 @@ timeline:
     main_bottom: true
     edu_top: true
     edu_bottom: true
-    exp_top: true
-    exp_bottom: true
+    exp_top: false
+    exp_bottom: false
+    merge_exp_to_main: true
+    fork_exp_from_main: true
     title: "SCADA and Industrial Control Systems Intern — City of Albany Water Department"
     subtitle: "Sep. 2025 – Aug. 2026"
     description: "• Automated water treatment data collection with SharePoint and Power Automate to make daily monitoring easier.<br>• Built a Canary Labs Historian data-trending package to chart operational metrics that were previously hidden.<br>• Helped complete a system-wide upgrade to the city's industrial control system."
@@ -165,8 +168,8 @@ timeline:
     main_bottom: true
     edu_top: true
     edu_bottom: true
-    exp_top: true
-    exp_bottom: true
+    exp_top: false
+    exp_bottom: false
     title: "Started M.S. in Software Engineering — Rochester Institute of Technology"
     subtitle: "Aug. 2025"
     description: "Began graduate coursework and research in the accelerated BS/MS Software Engineering track."
@@ -177,8 +180,9 @@ timeline:
     main_bottom: true
     edu_top: true
     edu_bottom: true
-    exp_top: true
+    exp_top: false
     exp_bottom: false
+    merge_exp_to_main: true
     fork_exp_from_main: true
     title: "Software Engineer — Rochester Institute of Technology"
     subtitle: "May 2025 – Sep. 2025"
@@ -197,6 +201,34 @@ timeline:
     title: "Started B.S. in Software Engineering — Rochester Institute of Technology"
     subtitle: "Aug. 2021"
     description: "Enrolled at RIT in Software Engineering."
+  - branch: "education"
+    icon: "academy"
+    currently: false
+    compact: true
+    main_top: true
+    main_bottom: true
+    edu_top: false
+    edu_bottom: false
+    merge_edu_to_main: true
+    fork_edu_from_main: true
+    exp_top: false
+    exp_bottom: false
+    title: "Scotia-Glenville High School"
+    subtitle: "2017 – 2021 · Scotia, NY"
+    description: "Graduated with High Honors · National Honor Society member."
+  - branch: "main"
+    icon: "glob"
+    currently: false
+    compact: true
+    main_top: true
+    main_bottom: true
+    edu_top: false
+    edu_bottom: false
+    exp_top: false
+    exp_bottom: false
+    title: "Became a U.S. Citizen"
+    subtitle: "2011"
+    description: "Naturalized as a United States citizen."
   - branch: "main"
     ref: "init"
     icon: "home"
@@ -210,4 +242,4 @@ timeline:
     exp_bottom: false
     title: "Born in 2003, October"
     subtitle: "Cavite, Philippines"
-    description: "TCOW metric starts here."
+    description: "Oh hey what's up?"

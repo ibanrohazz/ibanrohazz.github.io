@@ -605,16 +605,20 @@ html.dark .skill-chip-icon--invert {
   &--main {
     left: 12px;
     background-color: var(--branch-main);
+    z-index: 2;
   }
 
   &--education {
     left: 34px;
     background-color: var(--branch-edu);
+    z-index: 2;
+    box-shadow: -2.5px 0 0 var(--background), 2.5px 0 0 var(--background);
   }
 
   &--experience {
     left: 56px;
     background-color: var(--branch-exp);
+    z-index: 1;
   }
 
   &--top {
@@ -644,6 +648,11 @@ html.dark .skill-chip-icon--invert {
   height: 60px;
   overflow: visible;
   pointer-events: none;
+  z-index: 1;
+
+  &--merge {
+    top: -28px;
+  }
 }
 
 .git-connector {
@@ -674,34 +683,34 @@ html.dark .skill-chip-icon--invert {
 
 .git-node {
   position: absolute;
-  top: 2px;
-  width: 24px;
-  height: 24px;
+  top: 1px;
+  width: 26px;
+  height: 26px;
   border-radius: 9999px;
   display: flex;
   align-items: center;
   justify-content: center;
   transform: translateX(-50%);
-  z-index: 2;
-  box-shadow: 0 0 0 4px var(--background);
+  z-index: 3;
+  box-shadow: 0 0 0 3px var(--background);
 
   &--main {
     left: 12px;
-    background-color: var(--branch-main-bg);
+    background-color: color-mix(in srgb, var(--branch-main) 12%, var(--background));
     border: 2px solid var(--branch-main);
     color: var(--branch-main-fg);
   }
 
   &--education {
     left: 34px;
-    background-color: var(--branch-edu-bg);
+    background-color: color-mix(in srgb, var(--branch-edu) 12%, var(--background));
     border: 2px solid var(--branch-edu);
     color: var(--branch-edu-fg);
   }
 
   &--experience {
     left: 56px;
-    background-color: var(--branch-exp-bg);
+    background-color: color-mix(in srgb, var(--branch-exp) 12%, var(--background));
     border: 2px solid var(--branch-exp);
     color: var(--branch-exp-fg);
   }
@@ -720,8 +729,8 @@ html.dark .skill-chip-icon--invert {
 }
 
 .git-node-icon {
-  width: 0.75rem;
-  height: 0.75rem;
+  width: 0.875rem;
+  height: 0.875rem;
 }
 
 .git-commit {
