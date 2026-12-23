@@ -16,6 +16,23 @@
     />
     <link rel="icon" type="image/x-icon" href="{{ '/favicon.ico' | relative_url }}" />
     <link rel="shortcut icon" type="image/x-icon" href="{{ '/favicon.ico' | relative_url }}" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem("theme");
+          var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+          if (stored === "dark" || (!stored && prefersDark)) {
+            document.documentElement.classList.add("dark");
+          }
+        } catch (e) {}
+      })();
+    </script>
     <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v={{ site.time | date: '%s' }}" />
     {% seo title=false %}
   </head>
@@ -29,5 +46,39 @@
         {% include footer.html %}
       </div>
     </section>
+    <script>
+      (function () {
+        var mq = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
+        var btn = document.getElementById("theme-toggle");
+
+        if (mq) {
+          var onSystemChange = function (e) {
+            try {
+              if (!localStorage.getItem("theme")) {
+                document.documentElement.classList.toggle("dark", e.matches);
+              }
+            } catch (err) {}
+          };
+          if (mq.addEventListener) {
+            mq.addEventListener("change", onSystemChange);
+          } else if (mq.addListener) {
+            mq.addListener(onSystemChange);
+          }
+        }
+
+        if (!btn) return;
+        btn.addEventListener("click", function () {
+          var isDark = document.documentElement.classList.toggle("dark");
+          var systemDark = mq ? mq.matches : false;
+          try {
+            if (isDark === systemDark) {
+              localStorage.removeItem("theme");
+            } else {
+              localStorage.setItem("theme", isDark ? "dark" : "light");
+            }
+          } catch (e) {}
+        });
+      })();
+    </script>
   </body>
 </html>

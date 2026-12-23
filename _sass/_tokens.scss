@@ -1,0 +1,83 @@
+/* shadcn/ui Design Tokens (Zinc Neutral — Light & Dark) */
+:root {
+  --background: #ffffff;
+  --foreground: #09090b;
+  --card: #ffffff;
+  --card-foreground: #09090b;
+  --popover: #ffffff;
+  --popover-foreground: #09090b;
+  --primary: #18181b;
+  --primary-foreground: #fafafa;
+  --secondary: #f4f4f5;
+  --secondary-foreground: #18181b;
+  --muted: #f4f4f5;
+  --muted-foreground: #71717a;
+  --accent: #f4f4f5;
+  --accent-foreground: #18181b;
+  --destructive: #ef4444;
+  --destructive-foreground: #fafafa;
+  --border: #e4e4e7;
+  --input: #e4e4e7;
+  --ring: #18181b;
+  --radius: 0.5rem;
+
+  /* Timeline branch accents */
+  --branch-main: #4f46e5;
+  --branch-main-bg: #eef2ff;
+  --branch-main-fg: #3730a3;
+  --branch-main-border: #c7d2fe;
+  --branch-main-ring: rgba(79, 70, 229, 0.22);
+
+  --branch-edu: #f76902;
+  --branch-edu-bg: #fff3e8;
+  --branch-edu-fg: #c75300;
+  --branch-edu-border: #fbd0a8;
+  --branch-edu-ring: rgba(247, 105, 2, 0.24);
+
+  --branch-exp: #059669;
+  --branch-exp-bg: #ecfdf5;
+  --branch-exp-fg: #065f46;
+  --branch-exp-border: #a7f3d0;
+  --branch-exp-ring: rgba(5, 150, 105, 0.22);
+}
+
+html.dark {
+  --background: #09090b;
+  --foreground: #fafafa;
+  --card: #09090b;
+  --card-foreground: #fafafa;
+  --popover: #09090b;
+  --popover-foreground: #fafafa;
+  --primary: #fafafa;
+  --primary-foreground: #18181b;
+  --secondary: #27272a;
+  --secondary-foreground: #fafafa;
+  --muted: #27272a;
+  --muted-foreground: #a1a1aa;
+  --accent: #27272a;
+  --accent-foreground: #fafafa;
+  --destructive: #7f1d1d;
+  --destructive-foreground: #fafafa;
+  --border: #27272a;
+  --input: #27272a;
+  --ring: #d4d4d8;
+
+  /* Dark mode branch accents */
+  --branch-main: #818cf8;
+  --branch-main-bg: rgba(79, 70, 229, 0.16);
+  --branch-main-fg: #c7d2fe;
+  --branch-main-border: rgba(129, 140, 248, 0.35);
+  --branch-main-ring: rgba(129, 140, 248, 0.28);
+
+  --branch-edu: #f76902;
+  --branch-edu-bg: rgba(247, 105, 2, 0.16);
+  --branch-edu-fg: #fdba74;
+  --branch-edu-border: rgba(247, 105, 2, 0.4);
+  --branch-edu-ring: rgba(247, 105, 2, 0.3);
+
+  --branch-exp: #10b981;
+  --branch-exp-bg: rgba(16, 185, 129, 0.15);
+  --branch-exp-fg: #6ee7b7;
+  --branch-exp-border: rgba(16, 185, 129, 0.35);
+  --branch-exp-ring: rgba(16, 185, 129, 0.28);
+}
