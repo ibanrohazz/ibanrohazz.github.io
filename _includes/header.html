@@ -1,5 +1,9 @@
 <nav class="site-nav" aria-label="Main navigation">
   <div class="site-nav-inner">
+    <a href="{{ '/' | relative_url }}" class="site-brand">
+      <span>{{ site.title }}</span>
+    </a>
+
     <ul class="site-nav-list">
       {% for item in site.data.menu %}
       <li>
@@ -30,5 +34,16 @@
       </li>
       {% endfor %}
     </ul>
+
+    <button
+      id="theme-toggle"
+      type="button"
+      class="theme-toggle-btn"
+      aria-label="Toggle light and dark theme"
+      title="Toggle theme"
+    >
+      {% include icon.html name="sun" class="theme-icon theme-icon--sun" %}
+      {% include icon.html name="moon" class="theme-icon theme-icon--moon" %}
+    </button>
   </div>
 </nav>

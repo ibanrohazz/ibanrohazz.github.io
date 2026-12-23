@@ -5,17 +5,14 @@
       <span class="git-legend-item">
         <span class="git-legend-dot git-legend-dot--main"></span>
         <code>main</code>
-        <span class="git-legend-label">Life</span>
       </span>
       <span class="git-legend-item">
         <span class="git-legend-dot git-legend-dot--education"></span>
         <code>education</code>
-        <span class="git-legend-label">RIT</span>
       </span>
       <span class="git-legend-item">
         <span class="git-legend-dot git-legend-dot--experience"></span>
         <code>experience</code>
-        <span class="git-legend-label">Career</span>
       </span>
     </div>
   </div>
@@ -46,15 +43,27 @@
         <span class="git-line git-line--experience git-line--bottom"></span>
         {% endif %}
 
+        {% if entry.merge_edu_to_main %}
+        <svg class="git-curve git-curve--merge" viewBox="0 -28 76 60" width="76" height="60" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M 34 14 C 34 -6, 12 0, 12 -24" stroke="var(--branch-edu)" stroke-width="2.5" stroke-linecap="round" />
+        </svg>
+        {% endif %}
+
         {% if entry.fork_edu_from_main %}
         <svg class="git-curve" viewBox="0 0 76 60" width="76" height="60" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M 34 14 C 34 38, 12 34, 12 60" stroke="#F76902" stroke-width="2.5" stroke-linecap="round" />
+          <path d="M 34 14 C 34 36, 12 32, 12 56" stroke="var(--branch-edu)" stroke-width="2.5" stroke-linecap="round" />
+        </svg>
+        {% endif %}
+
+        {% if entry.merge_exp_to_main %}
+        <svg class="git-curve git-curve--merge" viewBox="0 -28 76 60" width="76" height="60" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M 56 14 C 56 -6, 12 0, 12 -24" stroke="var(--branch-exp)" stroke-width="2.5" stroke-linecap="round" />
         </svg>
         {% endif %}
 
         {% if entry.fork_exp_from_main %}
         <svg class="git-curve" viewBox="0 0 76 60" width="76" height="60" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <path d="M 56 14 C 56 42, 12 34, 12 60" stroke="#059669" stroke-width="2.5" stroke-linecap="round" />
+          <path d="M 56 14 C 56 40, 12 32, 12 56" stroke="var(--branch-exp)" stroke-width="2.5" stroke-linecap="round" />
         </svg>
         {% endif %}
 

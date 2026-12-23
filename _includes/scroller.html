@@ -1,8 +1,13 @@
 {% assign words = site.data.author.intro.scroller %}
-<div class="scroller">
-  <span>
-    {%- for word in words -%}
-      {{ word }}{% unless forloop.last %}<br />{% endunless %}
-    {%- endfor -%}
-  </span>
+{% if words and words.size > 0 %}
+<div class="author-scroller" aria-label="{{ words | join: ', ' }}">
+  <div class="scroller">
+    <span class="scroller-track">
+      {%- for word in words -%}
+        <span class="scroller-word">{{ word }}</span>
+      {%- endfor -%}
+      <span class="scroller-word" aria-hidden="true">{{ words.first }}</span>
+    </span>
+  </div>
 </div>
+{% endif %}

@@ -10,6 +10,7 @@
     <div class="author-identity">
       <h1 class="author-name">{{ author.name }}</h1>
       <div class="author-position">{{ author.position }}</div>
+      {% include scroller.html %}
       <a href="mailto:{{ author.email }}" class="author-email-mobile">
         {{ author.email }}
       </a>

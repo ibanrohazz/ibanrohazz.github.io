@@ -12,7 +12,7 @@
             src="{{ '/assets/devicon/' | append: item.icon | relative_url }}"
             alt=""
             aria-hidden="true"
-            class="skill-chip-icon"
+            class="skill-chip-icon{% if item.invert_dark %} skill-chip-icon--invert{% endif %}"
             loading="lazy"
           />
           {% endif %}

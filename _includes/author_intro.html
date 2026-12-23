@@ -1,12 +1,28 @@
 {% assign intro = site.data.author.intro %}
-<div class="author-intro">
-  <h2 class="intro-heading">
-    {{ intro.title }}
-  </h2>
-  <div class="intro-scroller-wrap">
-    {% include scroller.html %}
+<header class="author-intro">
+  {% if intro.eyebrow %}
+  <div class="intro-eyebrow">
+    <svg class="intro-eyebrow-diamond" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+      <path d="M8 1.5L13.5 8L8 14.5L2.5 8L8 1.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+    </svg>
+    <span>{{ intro.eyebrow }}</span>
   </div>
+  {% endif %}
+
+  <h2 class="intro-heading">
+    <span class="intro-name-first">{{ intro.first_name }}</span>
+    <span class="intro-name-last">{{ intro.last_name }}</span>
+  </h2>
+
+  {% if intro.tagline %}
+  <p class="intro-tagline">{{ intro.tagline }}</p>
+  {% endif %}
+
   <p class="intro-bio">
     {{ intro.bio }}
   </p>
-</div>
+
+  {% if intro.note %}
+  <p class="intro-note">{{ intro.note }}</p>
+  {% endif %}
+</header>

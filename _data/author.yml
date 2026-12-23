@@ -6,8 +6,12 @@ github: "ibanrohazz"
 image: "/Author.jpg"
 
 intro:
-  title: "👋 Hello, I'm Ivan Rojas!"
-  bio: "I'm a BS/MS Software Engineering Student and Teaching Assistant at RIT researching LLM applications in municipal SCADA pipelines. "
+  eyebrow: "BS/MS SOFTWARE ENGINEERING · RIT"
+  first_name: "Ivan"
+  last_name: "Rojas"
+  tagline: "SCADA & Industrial Systems · Full-Stack Development · Applied AI"
+  bio: "I'm a BS/MS Software Engineering student and Teaching Assistant at RIT with experience in full-stack development, industrial SCADA pipelines, and applied AI."
+  note: "currently researching <span class=\"intro-note-accent\">LLMs</span> + <span class=\"intro-note-accent\">SCADA</span> systems at RIT"
   scroller:
     - "engineer."
     - "geek."
@@ -21,66 +25,83 @@ socials:
 expertises:
   - category: "Languages"
     items:
-      - name: "JavaScript"
-        icon: "javascript.svg"
-      - name: "Python"
-        icon: "python-original.svg"
-      - name: "Java"
-        icon: "java-original.svg"
+      # OOP & Systems
       - name: "C"
         icon: "c-plain.svg"
-      - name: "C++"
-        icon: "c.svg"
-      - name: "HTML"
-        icon: "html.svg"
-      - name: "CSS"
-        icon: "css3-original.svg"
       - name: "C#"
         icon: "csharp-original.svg"
-      - name: "SQL (SQLite3)"
-        icon: "sqlite-original.svg"
+      - name: "C++"
+        icon: "c.svg"
+      - name: "Java"
+        icon: "java-original.svg"
+      - name: "Python"
+        icon: "python-original.svg"
+      # Scripting & Web
       - name: "Bash / PowerShell"
         icon: "bash-original.svg"
+        invert_dark: true
+      - name: "CSS"
+        icon: "css3-original.svg"
+      - name: "HTML"
+        icon: "html.svg"
+      - name: "JavaScript"
+        icon: "javascript.svg"
+      # Query
+      - name: "SQL (SQLite3)"
+        icon: "sqlite-original.svg"
   - category: "Frameworks"
     items:
-      - name: "React"
-        icon: "react-original.svg"
-      - name: "Node.js"
-        icon: "node.svg"
-      - name: "TailwindCSS"
-        icon: "tailwindcss.svg"
-      - name: "Express.js"
-        icon: "express-original.svg"
-      - name: "Next.js"
-        icon: "nextjs-original.svg"
-      - name: "Flask"
-        icon: "flask-original.svg"
-      - name: "FastAPI"
-        icon: "fastapi-original.svg"
+      # Frontend & UI
       - name: "Material-UI"
         icon: "materialui-original.svg"
+      - name: "Next.js"
+        icon: "nextjs-original.svg"
+        invert_dark: true
+      - name: "React"
+        icon: "react-original.svg"
+      - name: "TailwindCSS"
+        icon: "tailwindcss.svg"
+      # Backend & Runtime
+      - name: "Express.js"
+        icon: "express-original.svg"
+        invert_dark: true
+      - name: "FastAPI"
+        icon: "fastapi-original.svg"
+      - name: "Flask"
+        icon: "flask-original.svg"
+        invert_dark: true
+      - name: "Node.js"
+        icon: "node.svg"
   - category: "Developer Tools"
     items:
-      - name: "VS Code"
-        icon: "vscode.svg"
-      - name: "GitHub Actions"
-        icon: "githubactions-original.svg"
-      - name: "Docker"
-        icon: "docker-original.svg"
+      # Cloud Platforms
+      - name: "AWS"
+        icon: "aws-original.svg"
+      - name: "Azure"
+        icon: "azure-original.svg"
+      - name: "Google Cloud Platform"
+        icon: "googlecloud-original.svg"
+      # Industrial, SCADA & Enterprise Automation
+      - name: "Canary Labs Historian"
+        icon: "canary-historian.svg"
+      - name: "FactoryTalk View"
+        icon: "factorytalk.svg"
       - name: "Microsoft Power Automate"
         icon: "powerautomate.svg"
       - name: "SharePoint"
         icon: "sharepoint.svg"
-      - name: "Canary Labs Historian"
-        icon: "canary-historian.svg"
-      - name: "Google Cloud Platform"
-        icon: "googlecloud-original.svg"
-      - name: "Visual Studio"
-        icon: "visualstudio-original.svg"
       - name: "Studio 5000"
         icon: "studio5000.svg"
-      - name: "FactoryTalk View"
-        icon: "factorytalk.svg"
+      # DevOps & Containers
+      - name: "Docker"
+        icon: "docker-original.svg"
+      - name: "GitHub Actions"
+        icon: "githubactions-original.svg"
+      # IDEs
+      - name: "Visual Studio"
+        icon: "visualstudio-original.svg"
+      - name: "VS Code"
+        icon: "vscode.svg"
 
 timeline:
   - branch: "education"
@@ -95,7 +116,7 @@ timeline:
     exp_bottom: false
     title: "Pursuing B.S. & M.S. in Software Engineering — Rochester Institute of Technology"
     subtitle: "Present · Expected May 2027"
-    description: "• <strong>M.S. in Software Engineering</strong> (GPA: 3.67) — Researching LLM applications in municipal SCADA pipelines.<br>• <strong>B.S. in Software Engineering</strong> (GPA: 3.33) — Accelerated dual-degree program."
+    description: "• <strong>M.S. in Software Engineering</strong> (GPA: 3.78) — Researching LLM applications in municipal SCADA pipelines.<br>• <strong>B.S. in Software Engineering</strong> (GPA: 3.33) — Accelerated dual-degree program."
   - branch: "experience"
     ref: "HEAD -> experience"
     icon: "briefcase"
@@ -118,7 +139,8 @@ timeline:
     edu_top: true
     edu_bottom: true
     exp_top: true
-    exp_bottom: true
+    exp_bottom: false
+    fork_exp_from_main: true
     title: "REDCOM Artificial Intelligence Module"
     subtitle: "Aug. 2026 – Present"
     description: "Adding modular AI translation and hands-free voice radio controls to REDCOM's Sigma Command & Control platform using Azure AI, Sigma REST APIs, FFmpeg, and local Whisper.cpp fallback."
@@ -131,8 +153,10 @@ timeline:
     main_bottom: true
     edu_top: true
     edu_bottom: true
-    exp_top: true
-    exp_bottom: true
+    exp_top: false
+    exp_bottom: false
+    merge_exp_to_main: true
+    fork_exp_from_main: true
     title: "SCADA and Industrial Control Systems Intern — City of Albany Water Department"
     subtitle: "Sep. 2025 – Aug. 2026"
     description: "• Automated water treatment data collection with SharePoint and Power Automate to make daily monitoring easier.<br>• Built a Canary Labs Historian data-trending package to chart operational metrics that were previously hidden.<br>• Helped complete a system-wide upgrade to the city's industrial control system."
@@ -144,8 +168,8 @@ timeline:
     main_bottom: true
     edu_top: true
     edu_bottom: true
-    exp_top: true
-    exp_bottom: true
+    exp_top: false
+    exp_bottom: false
     title: "Started M.S. in Software Engineering — Rochester Institute of Technology"
     subtitle: "Aug. 2025"
     description: "Began graduate coursework and research in the accelerated BS/MS Software Engineering track."
@@ -156,8 +180,9 @@ timeline:
     main_bottom: true
     edu_top: true
     edu_bottom: true
-    exp_top: true
+    exp_top: false
     exp_bottom: false
+    merge_exp_to_main: true
     fork_exp_from_main: true
     title: "Software Engineer — Rochester Institute of Technology"
     subtitle: "May 2025 – Sep. 2025"
@@ -176,6 +201,34 @@ timeline:
     title: "Started B.S. in Software Engineering — Rochester Institute of Technology"
     subtitle: "Aug. 2021"
     description: "Enrolled at RIT in Software Engineering."
+  - branch: "education"
+    icon: "academy"
+    currently: false
+    compact: true
+    main_top: true
+    main_bottom: true
+    edu_top: false
+    edu_bottom: false
+    merge_edu_to_main: true
+    fork_edu_from_main: true
+    exp_top: false
+    exp_bottom: false
+    title: "Scotia-Glenville High School"
+    subtitle: "2017 – 2021 · Scotia, NY"
+    description: "Graduated with High Honors · National Honor Society member."
+  - branch: "main"
+    icon: "glob"
+    currently: false
+    compact: true
+    main_top: true
+    main_bottom: true
+    edu_top: false
+    edu_bottom: false
+    exp_top: false
+    exp_bottom: false
+    title: "Became a U.S. Citizen"
+    subtitle: "2011"
+    description: "Naturalized as a United States citizen."
   - branch: "main"
     ref: "init"
     icon: "home"
@@ -189,4 +242,4 @@ timeline:
     exp_bottom: false
     title: "Born in 2003, October"
     subtitle: "Cavite, Philippines"
-    description: "TCOW metric starts here."
+    description: "Oh hey what's up?"
