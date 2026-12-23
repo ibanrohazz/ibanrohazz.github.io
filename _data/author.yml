@@ -95,7 +95,7 @@ timeline:
     exp_bottom: false
     title: "Pursuing B.S. & M.S. in Software Engineering — Rochester Institute of Technology"
     subtitle: "Present · Expected May 2027"
-    description: "• <strong>M.S. in Software Engineering</strong> (GPA: 3.67) — Researching LLM applications in municipal SCADA pipelines.<br>• <strong>B.S. in Software Engineering</strong> (GPA: 3.33) — Accelerated dual-degree program."
+    description: "• <strong>M.S. in Software Engineering</strong> (GPA: 3.78) — Researching LLM applications in municipal SCADA pipelines.<br>• <strong>B.S. in Software Engineering</strong> (GPA: 3.33) — Accelerated dual-degree program."
   - branch: "experience"
     ref: "HEAD -> experience"
     icon: "briefcase"
