@@ -21,24 +21,27 @@
   --ring: #18181b;
   --radius: 0.5rem;
 
-  /* Timeline branch accents */
-  --branch-main: #4f46e5;
-  --branch-main-bg: #eef2ff;
-  --branch-main-fg: #3730a3;
-  --branch-main-border: #c7d2fe;
-  --branch-main-ring: rgba(79, 70, 229, 0.22);
+  /* Brand accent (RIT Orange for hero/scroller) */
+  --brand-accent: #f76902;
 
-  --branch-edu: #f76902;
-  --branch-edu-bg: #fff3e8;
-  --branch-edu-fg: #c75300;
-  --branch-edu-border: #fbd0a8;
-  --branch-edu-ring: rgba(247, 105, 2, 0.24);
+  /* Timeline branch RGB accents (Red = main, Green = education, Blue = experience) */
+  --branch-main: rgb(220, 38, 38);
+  --branch-main-bg: rgba(220, 38, 38, 0.08);
+  --branch-main-fg: rgb(185, 28, 28);
+  --branch-main-border: rgba(220, 38, 38, 0.28);
+  --branch-main-ring: rgba(220, 38, 38, 0.22);
 
-  --branch-exp: #059669;
-  --branch-exp-bg: #ecfdf5;
-  --branch-exp-fg: #065f46;
-  --branch-exp-border: #a7f3d0;
-  --branch-exp-ring: rgba(5, 150, 105, 0.22);
+  --branch-edu: rgb(22, 163, 74);
+  --branch-edu-bg: rgba(22, 163, 74, 0.08);
+  --branch-edu-fg: rgb(21, 128, 61);
+  --branch-edu-border: rgba(22, 163, 74, 0.28);
+  --branch-edu-ring: rgba(22, 163, 74, 0.22);
+
+  --branch-exp: rgb(37, 99, 235);
+  --branch-exp-bg: rgba(37, 99, 235, 0.08);
+  --branch-exp-fg: rgb(29, 78, 216);
+  --branch-exp-border: rgba(37, 99, 235, 0.28);
+  --branch-exp-ring: rgba(37, 99, 235, 0.22);
 }
 
 html.dark {
@@ -62,22 +65,24 @@ html.dark {
   --input: #27272a;
   --ring: #d4d4d8;
 
-  /* Dark mode branch accents */
-  --branch-main: #818cf8;
-  --branch-main-bg: rgba(79, 70, 229, 0.16);
-  --branch-main-fg: #c7d2fe;
-  --branch-main-border: rgba(129, 140, 248, 0.35);
-  --branch-main-ring: rgba(129, 140, 248, 0.28);
+  /* Dark mode brand & RGB branch accents */
+  --brand-accent: #f76902;
 
-  --branch-edu: #f76902;
-  --branch-edu-bg: rgba(247, 105, 2, 0.16);
-  --branch-edu-fg: #fdba74;
-  --branch-edu-border: rgba(247, 105, 2, 0.4);
-  --branch-edu-ring: rgba(247, 105, 2, 0.3);
+  --branch-main: rgb(248, 113, 113);
+  --branch-main-bg: rgba(239, 68, 68, 0.16);
+  --branch-main-fg: rgb(254, 202, 202);
+  --branch-main-border: rgba(248, 113, 113, 0.38);
+  --branch-main-ring: rgba(248, 113, 113, 0.28);
 
-  --branch-exp: #10b981;
-  --branch-exp-bg: rgba(16, 185, 129, 0.15);
-  --branch-exp-fg: #6ee7b7;
-  --branch-exp-border: rgba(16, 185, 129, 0.35);
-  --branch-exp-ring: rgba(16, 185, 129, 0.28);
+  --branch-edu: rgb(74, 222, 128);
+  --branch-edu-bg: rgba(34, 197, 94, 0.16);
+  --branch-edu-fg: rgb(187, 247, 208);
+  --branch-edu-border: rgba(74, 222, 128, 0.38);
+  --branch-edu-ring: rgba(74, 222, 128, 0.28);
+
+  --branch-exp: rgb(96, 165, 250);
+  --branch-exp-bg: rgba(59, 130, 246, 0.16);
+  --branch-exp-fg: rgb(191, 219, 254);
+  --branch-exp-border: rgba(96, 165, 250, 0.38);
+  --branch-exp-ring: rgba(96, 165, 250, 0.28);
 }

@@ -6,8 +6,12 @@ github: "ibanrohazz"
 image: "/Author.jpg"
 
 intro:
-  title: "👋 Hello, I'm Ivan Rojas!"
-  bio: "I'm a BS/MS Software Engineering Student and Teaching Assistant at RIT researching LLM applications in municipal SCADA pipelines. "
+  eyebrow: "BS/MS SOFTWARE ENGINEERING · RIT"
+  first_name: "Ivan"
+  last_name: "Rojas"
+  tagline: "SCADA & Industrial Systems · Full-Stack Development · Applied AI"
+  bio: "I'm a BS/MS Software Engineering student and Teaching Assistant at RIT with experience in full-stack development, industrial SCADA pipelines, and applied AI."
+  note: "currently researching <span class=\"intro-note-accent\">LLMs</span> + <span class=\"intro-note-accent\">SCADA</span> systems at RIT"
   scroller:
     - "engineer."
     - "geek."
@@ -41,6 +45,7 @@ expertises:
         icon: "sqlite-original.svg"
       - name: "Bash / PowerShell"
         icon: "bash-original.svg"
+        invert_dark: true
   - category: "Frameworks"
     items:
       - name: "React"
@@ -51,10 +56,13 @@ expertises:
         icon: "tailwindcss.svg"
       - name: "Express.js"
         icon: "express-original.svg"
+        invert_dark: true
       - name: "Next.js"
         icon: "nextjs-original.svg"
+        invert_dark: true
       - name: "Flask"
         icon: "flask-original.svg"
+        invert_dark: true
       - name: "FastAPI"
         icon: "fastapi-original.svg"
       - name: "Material-UI"

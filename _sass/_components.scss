@@ -162,14 +162,14 @@ html.dark .theme-icon--moon {
 
   @media (min-width: 768px) {
     flex-direction: row;
-    align-items: flex-start;
+    align-items: stretch;
     gap: 2.5rem;
   }
 }
 
 .home-sidebar {
   @media (min-width: 768px) {
-    width: 18rem;
+    width: 19rem;
     flex-shrink: 0;
   }
 }
@@ -241,6 +241,56 @@ html.dark .theme-icon--moon {
   margin-top: 0.15rem;
 }
 
+.author-scroller {
+  margin-top: 0.5rem;
+  display: flex;
+  justify-content: flex-start;
+
+  @media (min-width: 768px) {
+    justify-content: center;
+  }
+}
+
+.scroller {
+  height: 1.5em;
+  line-height: 1.5em;
+  overflow: hidden;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--brand-accent);
+}
+
+.scroller-track {
+  display: flex;
+  flex-direction: column;
+  animation: scroller-step 8s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}
+
+.scroller-word {
+  height: 1.5em;
+  line-height: 1.5em;
+  display: block;
+}
+
+@keyframes scroller-step {
+  0%, 18% {
+    transform: translateY(0);
+  }
+  25%, 43% {
+    transform: translateY(-1.5em);
+  }
+  50%, 68% {
+    transform: translateY(-3em);
+  }
+  75%, 93% {
+    transform: translateY(-4.5em);
+  }
+  100% {
+    transform: translateY(-6em);
+  }
+}
+
 .author-email-mobile {
   display: block;
   margin-top: 0.25rem;
@@ -259,20 +309,31 @@ html.dark .theme-icon--moon {
   border-top: 1px solid var(--border);
 
   @media (min-width: 768px) {
-    display: flex;
-    flex-direction: column;
-    gap: 0.625rem;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.625rem 0.5rem;
   }
 }
 
 .author-detail-row {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
-  font-size: 0.875rem;
+  justify-content: flex-start;
+  gap: 0.35rem;
+  font-size: 0.78rem;
   color: var(--muted-foreground);
+  min-width: 0;
+  white-space: nowrap;
+
+  &:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    justify-self: center;
+    justify-content: center;
+  }
 
   a {
+    overflow: hidden;
+    text-overflow: ellipsis;
     transition: color 0.15s ease;
 
     &:hover {
@@ -284,78 +345,86 @@ html.dark .theme-icon--moon {
 }
 
 .author-detail-icon {
-  width: 1.125rem;
-  height: 1.125rem;
+  width: 1rem;
+  height: 1rem;
   flex-shrink: 0;
   color: var(--muted-foreground);
 }
 
-/* Author Intro & Scroller */
+/* Author Intro / Hero Header */
 .author-intro {
-  margin-bottom: 2rem;
+  margin-bottom: 2.5rem;
+}
+
+.intro-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.65rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--brand-accent);
+}
+
+.intro-eyebrow-diamond {
+  width: 0.9rem;
+  height: 0.9rem;
+  flex-shrink: 0;
 }
 
 .intro-heading {
-  font-size: 2rem;
-  line-height: 1.15;
-  font-weight: 800;
-  letter-spacing: -0.03em;
+  font-size: 2.5rem;
+  line-height: 1.08;
+  font-weight: 900;
+  letter-spacing: -0.035em;
   color: var(--foreground);
 
   @media (min-width: 768px) {
-    font-size: 2.375rem;
+    font-size: 3.25rem;
   }
 }
 
-.intro-scroller-wrap {
-  margin-top: 0.75rem;
-  font-size: 1.75rem;
-  line-height: 2.1rem;
-  font-weight: 700;
-  letter-spacing: -0.025em;
-  text-transform: capitalize;
+.intro-name-first {
+  color: var(--foreground);
+}
+
+.intro-name-last {
+  color: var(--brand-accent);
+}
+
+.intro-tagline {
+  margin-top: 0.65rem;
+  font-size: 1.0625rem;
+  font-weight: 500;
+  letter-spacing: -0.01em;
   color: var(--muted-foreground);
 
   @media (min-width: 768px) {
-    font-size: 2rem;
-    line-height: 2.4rem;
-  }
-}
-
-.scroller {
-  height: 1.2em;
-  line-height: 1.2em;
-  position: relative;
-  overflow: hidden;
-  width: 100%;
-
-  > span {
-    position: absolute;
-    top: 0;
-    animation: scroller-slide 7s infinite;
-  }
-}
-
-@keyframes scroller-slide {
-  0% {
-    top: 0;
-  }
-  25% {
-    top: -1.2em;
-  }
-  50% {
-    top: -2.4em;
-  }
-  75% {
-    top: -3.6em;
+    font-size: 1.1875rem;
   }
 }
 
 .intro-bio {
   margin-top: 1.25rem;
-  font-size: 1rem;
+  font-size: 0.95rem;
   line-height: 1.7;
   color: var(--muted-foreground);
+  max-width: 56ch;
+}
+
+.intro-note {
+  margin-top: 0.875rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.8125rem;
+  color: var(--muted-foreground);
+}
+
+.intro-note-accent {
+  color: var(--brand-accent);
+  font-weight: 600;
 }
 
 /* Home Section Headings */
@@ -424,6 +493,10 @@ html.dark .theme-icon--moon {
   width: 1.05rem;
   object-fit: contain;
   flex-shrink: 0;
+}
+
+html.dark .skill-chip-icon--invert {
+  filter: invert(1);
 }
 
 /* Git-Log Branch Graph Timeline */
